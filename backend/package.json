@@ -1,0 +1,15 @@
+{
+  "name": "bfhl-hierarchy-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SRM Full Stack Engineering Challenge backend",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
