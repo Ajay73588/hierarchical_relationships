@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BFHL Hierarchy Builder</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="panel">
+        <h1>BFHL Hierarchy Builder</h1>
+        <p class="intro">
+          Enter a JSON payload with a <code>data</code> array, then submit it to
+          the backend.
+        </p>
+
+        <label class="field-label" for="apiBaseUrl">API base URL</label>
+        <input
+          id="apiBaseUrl"
+          class="text-input"
+          type="text"
+          value="http://localhost:3000"
+          spellcheck="false"
+        />
+
+        <label class="field-label" for="payload">Request payload</label>
+        <textarea id="payload" class="payload-input" spellcheck="false">
+{
+  "data": [
+    "A->B",
+    "A->C",
+    "B->D",
+    "C->E",
+    "E->F",
+    "X->Y",
+    "Y->Z",
+    "Z->X",
+    "P->Q",
+    "Q->R",
+    "G->H",
+    "G->H",
+    "G->I",
+    "hello",
+    "1->2",
+    "A->"
+  ]
+}
+        </textarea>
+
+        <button id="submitBtn" class="submit-btn" type="button">
+          Submit
+        </button>
+        <p id="status" class="status" aria-live="polite"></p>
+      </section>
+
+      <section class="panel">
+        <div class="response-header">
+          <h2>Response</h2>
+          <button id="copyBtn" class="copy-btn" type="button">Copy JSON</button>
+        </div>
+        <pre id="response" class="response-box">Submit a request to see the result.</pre>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
